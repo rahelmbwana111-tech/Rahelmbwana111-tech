@@ -14,3 +14,50 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+#   Reyhan Tanzania Safaris
+
+![Reyhan Tanzania Safaris](reyhan_safari_github_banner.jpg)
+
+### Explore Tanzania. Discover Nature. Experience Adventure.
+
+Welcome to **Reyhan Tanzania Safaris** — a travel brand inspired by Tanzania's extraordinary wildlife, landscapes, mountains and beaches.
+
+We showcase unforgettable travel experiences across Tanzania.
+
+---
+
+## 🐘 Our Services
+
+-   Wildlife Safaris
+-   Mount Kilimanjaro Climbing
+-   Zanzibar Beach Holidays
+-   Tanzania Adventure Tours
+
+---
+
+##   Destinations
+
+- Serengeti National Park
+- Ngorongoro Crater
+- Tarangire National Park
+- Lake Manyara National Park
+- Mount Kilimanjaro
+- Zanzibar Island
+
+---
+
+##   Our Website Project
+
+I'm learning web development while building the online presence of Reyhan Tanzania Safaris.
+
+🔗 [Explore our website project on GitHub](https://github.com/rahelmbwana111-tech/reyhan-tanzania-safari)
+
+---
+
+##   Location
+
+Arusha & Moshi, Tanzania 
+
+---
+
+### Explore • Discover • Experience
